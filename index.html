@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yogeshwaran M | Portfolio</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #f6f6f6;
+      color: #222;
+    }
+
+    /* Navbar */
+    header {
+      background: #111;
+      padding: 15px 50px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      color: #fff;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* Hero */
+    .hero {
+      height: 90vh;
+      background: linear-gradient(to right, #00a7ad, #2f3e46);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+    }
+
+    .hero span {
+      font-weight: bold;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin: 15px 0 30px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    .btn {
+      padding: 12px 25px;
+      background: #000;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      display: inline-block;
+    }
+
+    .btn.outline {
+      background: transparent;
+      border: 2px solid #000;
+    }
+
+    .btn.small {
+      padding: 8px 18px;
+      margin-top: 10px;
+    }
+
+    .social-icons {
+      margin-top: 30px;
+      display: flex;
+      gap: 20px;
+      font-size: 22px;
+    }
+
+    /* Sections */
+    section {
+      padding: 70px 100px;
+      text-align: center;
+    }
+
+    section h2 {
+      color: #00a7ad;
+      font-size: 36px;
+      margin-bottom: 30px;
+    }
+
+    /* About */
+    .about-text {
+      max-width: 900px;
+      margin: auto;
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    /* Skills */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .skill-card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    .skill-card i {
+      font-size: 40px;
+      color: #00a7ad;
+      margin-bottom: 10px;
+    }
+
+    /* Projects */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 30px;
+    }
+
+    .project-card {
+      background: #fff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    }
+
+    /* Education */
+    .edu-card {
+      background: #fff;
+      padding: 30px;
+      border-left: 6px solid #00a7ad;
+      margin: 25px auto;
+      max-width: 800px;
+      text-align: left;
+    }
+
+    /* Contact */
+    .contact-info p {
+      font-size: 18px;
+      margin: 10px 0;
+    }
+
+    /* Footer */
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 25px;
+    }
+
+    .footer-icons {
+      margin-top: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      font-size: 20px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      section {
+        padding: 60px 20px;
+      }
+
+      .hero h1 {
+        font-size: 34px;
+      }
+
+      .nav-links {
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="nav">
+    <div class="logo">YM</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<section id="home" class="hero">
+  <h1>I'm <span>YOGESHWARAN M</span></h1>
+  <p>Software Developer | AI & Cyber Security Enthusiast</p>
+
+  <div class="hero-buttons">
+    <a href="#" class="btn">Download Resume</a>
+    <a href="#projects" class="btn outline">View Projects</a>
+  </div>
+
+  <div class="social-icons">
+    <i class="fab fa-linkedin"></i>
+    <i class="fab fa-github"></i>
+    <i class="fas fa-code"></i>
+    <i class="fab fa-instagram"></i>
+  </div>
+</section>
+
+<section>
+  <h2>About Me</h2>
+  <p class="about-text">
+    Aspiring AI Engineer with hands-on experience in cyber security, blockchain
+    technologies and data analysis. Strong programming skills in Python, C, and Java
+    with a keen interest in building intelligent systems. Looking for an entry-level
+    role to apply technical knowledge and grow in the AI and software domain.
+  </p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill-card"><i class="fab fa-python"></i><h3>Python</h3></div>
+    <div class="skill-card"><i class="fab fa-java"></i><h3>Java</h3></div>
+    <div class="skill-card"><i class="fas fa-code"></i><h3>C++</h3></div>
+    <div class="skill-card"><i class="fab fa-html5"></i><h3>HTML</h3></div>
+    <div class="skill-card"><i class="fab fa-css3-alt"></i><h3>CSS</h3></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="project-card">
+      <h3>Online Quiz Application</h3>
+      <p>HTML, CSS, JavaScript</p>
+      <a href="#" class="btn small">Live Demo</a>
+    </div>
+
+    <div class="project-card">
+      <h3>Train Ticket Booking</h3>
+      <p>Console Style Web App</p>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+
+  <div class="edu-card">
+    <h3>B.E – Computer Science</h3>
+    <p>Bannari Amman Institute of Technology (2024–2028)</p>
+    <p>CGPA: 7.02</p>
+  </div>
+
+  <div class="edu-card">
+    <h3>HSC – Computer Science</h3>
+    <p>91%</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact-info">
+    <p><i class="fas fa-phone"></i> 9345831306</p>
+    <p><i class="fas fa-envelope"></i> yogeshwaranm130207@gmail.com</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Yogeshwaran M</p>
+  <div class="footer-icons">
+    <i class="fab fa-linkedin"></i>
+    <i class="fab fa-github"></i>
+    <i class="fas fa-code"></i>
+    <i class="fab fa-instagram"></i>
+  </div>
+</footer>
+
+</body>
+</html>
